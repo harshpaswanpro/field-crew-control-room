@@ -1,0 +1,27 @@
+officer,business,task,place,operator,hours,status
+Asha,Tailor A,stitching,workshop,T1,2,confirmed
+Asha,Tailor B,cutting cloth,workshop,T2,2,confirmed
+Asha,Laundry A,ironing,laundry,L1,2,confirmed
+Bala,Bakery A,shaping dough,kitchen,K1,2,confirmed
+Bala,Bakery A,packing boxes,kitchen,K1,2,confirmed
+Bala,Cycle shop A,wheel repair,workshop,W1,2,confirmed
+Charu,Dosa stall A,dosa making,kitchen,K2,2,confirmed
+Charu,Flower stall A,stringing garlands,shop,F1,2,confirmed
+Charu,Laundry B,folding,laundry,L2,2,confirmed
+Dev,Pottery A,throwing pots,workshop,P1,2,confirmed
+Dev,Tailor C,stitching,workshop,T3,2,confirmed
+Esha,Kitchen A,chopping,kitchen,K3,2,confirmed
+Esha,Kitchen B,washing dishes,kitchen,K4,2,confirmed
+Esha,Shop A,stacking shelves,shop,S1,2,confirmed
+Faiz,Shop B,packing orders,shop,S2,2,confirmed
+Faiz,Flower stall B,stringing garlands,shop,F2,2,confirmed
+Faiz,Laundry C,ironing,laundry,L3,2,confirmed
+Gita,Cycle shop B,wheel repair,workshop,W2,2,confirmed
+Gita,Dosa stall B,dosa making,kitchen,K5,2,confirmed
+Gita,Tailor D,buttonholes,workshop,T4,2,confirmed
+Hari,Bakery B,shaping dough,kitchen,K6,2,confirmed
+Hari,Shop C,stacking shelves,shop,S3,2,confirmed
+Hari,Laundry D,folding,laundry,L4,2,confirmed
+,Pottery B,glazing,workshop,P2,2,backup
+,Kitchen C,chopping,kitchen,K7,2,backup
+,Shop D,packing orders,shop,S4,2,backup

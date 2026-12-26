@@ -1,0 +1,29 @@
+kit,kind,officer,out,back,condition
+Rig 01,rig,Asha,08:13,19:14,ok
+Rig 02,rig,Bala,08:16,19:18,ok
+Rig 03,rig,Charu,08:19,19:22,ok
+Rig 04,rig,Dev,08:22,,ok
+Rig 05,rig,Esha,08:25,19:30,ok
+Rig 06,rig,Faiz,08:28,19:34,ok
+Rig 07,rig,Gita,08:31,19:38,strap torn
+Rig 08,rig,Hari,08:34,19:42,ok
+Card 01,card,Asha,08:13,19:14,ok
+Card 02,card,Asha,08:13,19:14,ok
+Card 03,card,Bala,08:16,19:18,ok
+Card 04,card,Bala,08:16,19:18,ok
+Card 05,card,Charu,08:19,19:22,ok
+Card 06,card,Charu,08:19,19:22,ok
+Card 07,card,Dev,08:22,19:26,ok
+Card 08,card,Dev,08:22,,ok
+Card 09,card,Esha,08:25,19:30,ok
+Card 10,card,Esha,08:25,19:30,ok
+Card 11,card,Faiz,08:28,19:34,ok
+Card 12,card,Faiz,08:28,19:34,ok
+Card 13,card,Gita,08:31,19:38,ok
+Card 14,card,Gita,08:31,19:38,ok
+Card 15,card,Hari,08:34,,ok
+Card 16,card,Hari,08:34,19:42,will not read
+Rig 09,rig,,,,ok
+Rig 10,rig,,,,ok
+Rig 11,rig,,,,lens scratched
+Rig 12,rig,,,,ok

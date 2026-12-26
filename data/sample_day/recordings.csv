@@ -1,0 +1,23 @@
+officer,business,place,operator,hours,check
+Asha,Tailor A,workshop,T1,2,ok
+Asha,Tailor B,workshop,T2,2,ok
+Asha,Laundry A,laundry,L1,2,ok
+Bala,Bakery A,kitchen,K1,2,ok
+Bala,Bakery A,kitchen,K1,1,ok
+Bala,Cycle shop A,workshop,W1,1.5,camera tilted
+Charu,Dosa stall A,kitchen,K2,2,ok
+Charu,Flower stall A,shop,F1,2,ok
+Charu,Laundry B,laundry,L2,2,ok
+Dev,Pottery A,workshop,P1,2,ok
+Dev,Pottery B,workshop,P2,2,ok
+Esha,Kitchen A,kitchen,K3,2,ok
+Esha,Kitchen B,kitchen,K4,2,ok
+Esha,Shop A,shop,S1,2,ok
+Faiz,Shop B,shop,S2,2,ok
+Faiz,Flower stall B,shop,F2,2,ok
+Faiz,Laundry C,laundry,L3,1.5,ok
+Gita,Cycle shop B,workshop,W2,1.5,ok
+Gita,Dosa stall B,kitchen,K5,2,ok
+Gita,Tailor D,workshop,T4,2,ok
+Hari,Bakery B,kitchen,K6,1.5,ok
+Hari,Shop C,shop,S3,1,ok
