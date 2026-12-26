@@ -1,5 +1,7 @@
 # Rig Room: who is about to miss the day?
 
+> **Eight people in the field, three calls. Who gets one?** Call those with the least done. That finds 58% of short days. Calling the quiet ones finds 47%.
+
 **You coordinate eight people in the field and have time for three calls. Who gets one?** This project tests four ways to choose on 16,784 real working days. It then turns the best answers into a desk that plans the day, picks the calls, counts the kit back in and writes the closing report.
 
 **[Make the three calls](https://harshpaswanpro.github.io/field-crew-control-room/)** (works on a phone too)
@@ -95,3 +97,5 @@ The team size, number of calls, limits and backup settings are in [config.yml](c
 [LaDe-D](https://huggingface.co/datasets/Cainiao-AI/LaDe-D), last-mile delivery records from Cainiao, Apache 2.0. See [data/README.md](data/README.md) for what I kept and changed.
 
 This is an independent student project, built with AI assistance. It is not connected with any company named here.
+
+**[See all my projects](https://harshpaswanpro.github.io/)** in one room.
