@@ -1,0 +1,16 @@
+# What you can change without touching the code
+study:
+  team_size: 8
+  calls_per_check: 3
+  enough: 0.9                 # a day is short when less than this share of the target is done by 19:00
+
+day:
+  calls_per_check: 3
+  max_hours_per_operator: 2   # hours one person at a business can be filmed before extra footage stops counting
+  max_hours_per_place: 14     # the same, for one kind of place
+  fall_through: 0.2           # share of confirmed businesses that cancel on the day. An assumption: replace with your own
+  sure: 0.95                  # how sure you want to be that nobody is left idle
+
+game:
+  seed: 11
+  days: 4
