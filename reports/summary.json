@@ -1,0 +1,2147 @@
+{
+ "rows": 18109,
+ "officers": 839,
+ "short": 6663,
+ "rules": {
+  "share": "Smallest share of target done",
+  "gap": "Most left, minus their usual pace",
+  "past": "Fell short most often before",
+  "quiet": "Quiet for the longest"
+ },
+ "study": {
+  "team_size": 8,
+  "calls": 3,
+  "enough": 0.9,
+  "guess": 0.375,
+  "cities": {
+   "All": {
+    "teams": 2098,
+    "days": 16784,
+    "short": 6245,
+    "checks": {
+     "11": {
+      "share": {
+       "found": 3222,
+       "share": 0.5159,
+       "right": 0.5119
+      },
+      "gap": {
+       "found": 3452,
+       "share": 0.5528,
+       "right": 0.5485
+      },
+      "past": {
+       "found": 3668,
+       "share": 0.5873,
+       "right": 0.5828
+      },
+      "quiet": {
+       "found": 2961,
+       "share": 0.4741,
+       "right": 0.4704
+      },
+      "gain": {
+       "points": 4.2,
+       "low": 3.3,
+       "high": 5.1
+      }
+     },
+     "13": {
+      "share": {
+       "found": 3486,
+       "share": 0.5582,
+       "right": 0.5539
+      },
+      "gap": {
+       "found": 3670,
+       "share": 0.5877,
+       "right": 0.5831
+      },
+      "past": {
+       "found": 3670,
+       "share": 0.5877,
+       "right": 0.5831
+      },
+      "quiet": {
+       "found": 2701,
+       "share": 0.4325,
+       "right": 0.4291
+      },
+      "gain": {
+       "points": 12.6,
+       "low": 11.4,
+       "high": 13.9
+      }
+     },
+     "15": {
+      "share": {
+       "found": 3640,
+       "share": 0.5829,
+       "right": 0.5783
+      },
+      "gap": {
+       "found": 3749,
+       "share": 0.6003,
+       "right": 0.5956
+      },
+      "past": {
+       "found": 3682,
+       "share": 0.5896,
+       "right": 0.585
+      },
+      "quiet": {
+       "found": 2930,
+       "share": 0.4692,
+       "right": 0.4655
+      },
+      "gain": {
+       "points": 11.4,
+       "low": 10.0,
+       "high": 12.9
+      }
+     },
+     "17": {
+      "share": {
+       "found": 4120,
+       "share": 0.6597,
+       "right": 0.6546
+      },
+      "gap": {
+       "found": 4124,
+       "share": 0.6604,
+       "right": 0.6552
+      },
+      "past": {
+       "found": 3852,
+       "share": 0.6168,
+       "right": 0.612
+      },
+      "quiet": {
+       "found": 3143,
+       "share": 0.5033,
+       "right": 0.4994
+      },
+      "gain": {
+       "points": 15.6,
+       "low": 14.6,
+       "high": 16.7
+      }
+     }
+    }
+   },
+   "Chongqing": {
+    "teams": 1661,
+    "days": 13288,
+    "short": 5636,
+    "checks": {
+     "11": {
+      "share": {
+       "found": 2915,
+       "share": 0.5172,
+       "right": 0.585
+      },
+      "gap": {
+       "found": 3071,
+       "share": 0.5449,
+       "right": 0.6163
+      },
+      "past": {
+       "found": 3250,
+       "share": 0.5767,
+       "right": 0.6522
+      },
+      "quiet": {
+       "found": 2653,
+       "share": 0.4707,
+       "right": 0.5324
+      },
+      "gain": {
+       "points": 4.6,
+       "low": 3.6,
+       "high": 5.6
+      }
+     },
+     "13": {
+      "share": {
+       "found": 3083,
+       "share": 0.547,
+       "right": 0.6187
+      },
+      "gap": {
+       "found": 3252,
+       "share": 0.577,
+       "right": 0.6526
+      },
+      "past": {
+       "found": 3251,
+       "share": 0.5768,
+       "right": 0.6524
+      },
+      "quiet": {
+       "found": 2421,
+       "share": 0.4296,
+       "right": 0.4859
+      },
+      "gain": {
+       "points": 11.7,
+       "low": 10.4,
+       "high": 13.1
+      }
+     },
+     "15": {
+      "share": {
+       "found": 3175,
+       "share": 0.5633,
+       "right": 0.6372
+      },
+      "gap": {
+       "found": 3293,
+       "share": 0.5843,
+       "right": 0.6608
+      },
+      "past": {
+       "found": 3258,
+       "share": 0.5781,
+       "right": 0.6538
+      },
+      "quiet": {
+       "found": 2621,
+       "share": 0.465,
+       "right": 0.526
+      },
+      "gain": {
+       "points": 9.8,
+       "low": 8.4,
+       "high": 11.4
+      }
+     },
+     "17": {
+      "share": {
+       "found": 3612,
+       "share": 0.6409,
+       "right": 0.7249
+      },
+      "gap": {
+       "found": 3618,
+       "share": 0.6419,
+       "right": 0.7261
+      },
+      "past": {
+       "found": 3379,
+       "share": 0.5995,
+       "right": 0.6781
+      },
+      "quiet": {
+       "found": 2738,
+       "share": 0.4858,
+       "right": 0.5495
+      },
+      "gain": {
+       "points": 15.5,
+       "low": 14.4,
+       "high": 16.6
+      }
+     }
+    }
+   },
+   "Yantai": {
+    "teams": 437,
+    "days": 3496,
+    "short": 609,
+    "checks": {
+     "11": {
+      "share": {
+       "found": 307,
+       "share": 0.5041,
+       "right": 0.2342
+      },
+      "gap": {
+       "found": 381,
+       "share": 0.6256,
+       "right": 0.2906
+      },
+      "past": {
+       "found": 418,
+       "share": 0.6864,
+       "right": 0.3188
+      },
+      "quiet": {
+       "found": 308,
+       "share": 0.5057,
+       "right": 0.2349
+      },
+      "gain": {
+       "points": -0.2,
+       "low": -1.4,
+       "high": 1.1
+      }
+     },
+     "13": {
+      "share": {
+       "found": 403,
+       "share": 0.6617,
+       "right": 0.3074
+      },
+      "gap": {
+       "found": 418,
+       "share": 0.6864,
+       "right": 0.3188
+      },
+      "past": {
+       "found": 419,
+       "share": 0.688,
+       "right": 0.3196
+      },
+      "quiet": {
+       "found": 280,
+       "share": 0.4598,
+       "right": 0.2136
+      },
+      "gain": {
+       "points": 20.2,
+       "low": 15.6,
+       "high": 24.7
+      }
+     },
+     "15": {
+      "share": {
+       "found": 465,
+       "share": 0.7635,
+       "right": 0.3547
+      },
+      "gap": {
+       "found": 456,
+       "share": 0.7488,
+       "right": 0.3478
+      },
+      "past": {
+       "found": 424,
+       "share": 0.6962,
+       "right": 0.3234
+      },
+      "quiet": {
+       "found": 309,
+       "share": 0.5074,
+       "right": 0.2357
+      },
+      "gain": {
+       "points": 25.6,
+       "low": 20.6,
+       "high": 30.5
+      }
+     },
+     "17": {
+      "share": {
+       "found": 508,
+       "share": 0.8342,
+       "right": 0.3875
+      },
+      "gap": {
+       "found": 506,
+       "share": 0.8309,
+       "right": 0.386
+      },
+      "past": {
+       "found": 473,
+       "share": 0.7767,
+       "right": 0.3608
+      },
+      "quiet": {
+       "found": 405,
+       "share": 0.665,
+       "right": 0.3089
+      },
+      "gain": {
+       "points": 16.9,
+       "low": 13.3,
+       "high": 20.5
+      }
+     }
+    }
+   }
+  }
+ },
+ "days": [
+  {
+   "city": "Chongqing",
+   "date": "2022-09-23",
+   "people": [
+    {
+     "target": 20,
+     "done": [
+      4,
+      6,
+      9,
+      18,
+      18
+     ],
+     "last": [
+      658,
+      738,
+      894,
+      971
+     ],
+     "past": 0.183,
+     "short": false
+    },
+    {
+     "target": 20,
+     "done": [
+      1,
+      3,
+      3,
+      9,
+      15
+     ],
+     "last": [
+      554,
+      711,
+      711,
+      995
+     ],
+     "past": 0.611,
+     "short": true
+    },
+    {
+     "target": 20,
+     "done": [
+      0,
+      0,
+      0,
+      8,
+      17
+     ],
+     "last": [
+      null,
+      null,
+      null,
+      1016
+     ],
+     "past": 0.866,
+     "short": true
+    },
+    {
+     "target": 20,
+     "done": [
+      2,
+      4,
+      4,
+      12,
+      19
+     ],
+     "last": [
+      614,
+      735,
+      735,
+      1014
+     ],
+     "past": 0.477,
+     "short": false
+    },
+    {
+     "target": 20,
+     "done": [
+      2,
+      6,
+      7,
+      19,
+      19
+     ],
+     "last": [
+      644,
+      718,
+      886,
+      1012
+     ],
+     "past": 0.291,
+     "short": false
+    },
+    {
+     "target": 22,
+     "done": [
+      2,
+      2,
+      9,
+      17,
+      22
+     ],
+     "last": [
+      641,
+      641,
+      896,
+      1012
+     ],
+     "past": 0.394,
+     "short": false
+    },
+    {
+     "target": 30,
+     "done": [
+      0,
+      0,
+      0,
+      4,
+      14
+     ],
+     "last": [
+      null,
+      null,
+      null,
+      1019
+     ],
+     "past": 0.694,
+     "short": true
+    },
+    {
+     "target": 25,
+     "done": [
+      1,
+      3,
+      5,
+      16,
+      23
+     ],
+     "last": [
+      618,
+      742,
+      848,
+      1016
+     ],
+     "past": 0.216,
+     "short": false
+    }
+   ],
+   "picks": {
+    "share": {
+     "11": [
+      6,
+      2,
+      7
+     ],
+     "13": [
+      6,
+      2,
+      5
+     ],
+     "15": [
+      6,
+      2,
+      1
+     ],
+     "17": [
+      6,
+      2,
+      1
+     ]
+    },
+    "gap": {
+     "11": [
+      6,
+      7,
+      2
+     ],
+     "13": [
+      6,
+      2,
+      7
+     ],
+     "15": [
+      6,
+      2,
+      7
+     ],
+     "17": [
+      6,
+      1,
+      2
+     ]
+    },
+    "past": {
+     "11": [
+      2,
+      6,
+      1
+     ],
+     "13": [
+      2,
+      6,
+      1
+     ],
+     "15": [
+      2,
+      6,
+      1
+     ],
+     "17": [
+      2,
+      6,
+      1
+     ]
+    },
+    "quiet": {
+     "11": [
+      6,
+      2,
+      1
+     ],
+     "13": [
+      6,
+      2,
+      5
+     ],
+     "15": [
+      6,
+      2,
+      1
+     ],
+     "17": [
+      1,
+      5,
+      3
+     ]
+    }
+   }
+  },
+  {
+   "city": "Chongqing",
+   "date": "2022-10-17",
+   "people": [
+    {
+     "target": 24,
+     "done": [
+      8,
+      13,
+      14,
+      20,
+      21
+     ],
+     "last": [
+      648,
+      702,
+      877,
+      1014
+     ],
+     "past": 0.29,
+     "short": true
+    },
+    {
+     "target": 21,
+     "done": [
+      1,
+      11,
+      12,
+      16,
+      19
+     ],
+     "last": [
+      648,
+      767,
+      795,
+      1004
+     ],
+     "past": 0.327,
+     "short": false
+    },
+    {
+     "target": 24,
+     "done": [
+      4,
+      4,
+      9,
+      17,
+      23
+     ],
+     "last": [
+      570,
+      570,
+      891,
+      1010
+     ],
+     "past": 0.44,
+     "short": false
+    },
+    {
+     "target": 31,
+     "done": [
+      8,
+      12,
+      19,
+      21,
+      27
+     ],
+     "last": [
+      613,
+      742,
+      897,
+      991
+     ],
+     "past": 0.314,
+     "short": true
+    },
+    {
+     "target": 22,
+     "done": [
+      0,
+      9,
+      12,
+      15,
+      18
+     ],
+     "last": [
+      null,
+      777,
+      893,
+      941
+     ],
+     "past": 0.33,
+     "short": true
+    },
+    {
+     "target": 23,
+     "done": [
+      7,
+      10,
+      13,
+      21,
+      23
+     ],
+     "last": [
+      638,
+      717,
+      899,
+      1014
+     ],
+     "past": 0.44,
+     "short": false
+    },
+    {
+     "target": 20,
+     "done": [
+      6,
+      8,
+      8,
+      14,
+      20
+     ],
+     "last": [
+      648,
+      668,
+      668,
+      958
+     ],
+     "past": 0.44,
+     "short": false
+    },
+    {
+     "target": 20,
+     "done": [
+      8,
+      8,
+      12,
+      20,
+      20
+     ],
+     "last": [
+      649,
+      649,
+      895,
+      1000
+     ],
+     "past": 0.314,
+     "short": false
+    }
+   ],
+   "picks": {
+    "share": {
+     "11": [
+      4,
+      1,
+      2
+     ],
+     "13": [
+      2,
+      3,
+      7
+     ],
+     "15": [
+      2,
+      6,
+      4
+     ],
+     "17": [
+      3,
+      4,
+      6
+     ]
+    },
+    "gap": {
+     "11": [
+      3,
+      4,
+      1
+     ],
+     "13": [
+      3,
+      2,
+      4
+     ],
+     "15": [
+      2,
+      0,
+      3
+     ],
+     "17": [
+      3,
+      4,
+      0
+     ]
+    },
+    "past": {
+     "11": [
+      2,
+      5,
+      6
+     ],
+     "13": [
+      2,
+      5,
+      6
+     ],
+     "15": [
+      2,
+      5,
+      6
+     ],
+     "17": [
+      2,
+      6,
+      4
+     ]
+    },
+    "quiet": {
+     "11": [
+      4,
+      2,
+      3
+     ],
+     "13": [
+      2,
+      7,
+      6
+     ],
+     "15": [
+      6,
+      1,
+      0
+     ],
+     "17": [
+      4,
+      6,
+      3
+     ]
+    }
+   }
+  },
+  {
+   "city": "Yantai",
+   "date": "2022-08-10",
+   "people": [
+    {
+     "target": 20,
+     "done": [
+      0,
+      2,
+      10,
+      19,
+      19
+     ],
+     "last": [
+      null,
+      744,
+      888,
+      1019
+     ],
+     "past": 0.134,
+     "short": false
+    },
+    {
+     "target": 31,
+     "done": [
+      5,
+      12,
+      20,
+      27,
+      29
+     ],
+     "last": [
+      540,
+      779,
+      897,
+      1002
+     ],
+     "past": 0.052,
+     "short": false
+    },
+    {
+     "target": 32,
+     "done": [
+      0,
+      7,
+      15,
+      17,
+      26
+     ],
+     "last": [
+      null,
+      769,
+      890,
+      982
+     ],
+     "past": 0.241,
+     "short": true
+    },
+    {
+     "target": 25,
+     "done": [
+      1,
+      10,
+      17,
+      20,
+      25
+     ],
+     "last": [
+      655,
+      768,
+      891,
+      1012
+     ],
+     "past": 0.025,
+     "short": false
+    },
+    {
+     "target": 36,
+     "done": [
+      0,
+      5,
+      13,
+      21,
+      32
+     ],
+     "last": [
+      null,
+      775,
+      881,
+      1002
+     ],
+     "past": 0.149,
+     "short": true
+    },
+    {
+     "target": 27,
+     "done": [
+      0,
+      10,
+      20,
+      27,
+      27
+     ],
+     "last": [
+      null,
+      776,
+      891,
+      1014
+     ],
+     "past": 0.168,
+     "short": false
+    },
+    {
+     "target": 28,
+     "done": [
+      0,
+      0,
+      2,
+      11,
+      19
+     ],
+     "last": [
+      null,
+      null,
+      882,
+      1015
+     ],
+     "past": 0.392,
+     "short": true
+    },
+    {
+     "target": 23,
+     "done": [
+      3,
+      10,
+      16,
+      22,
+      22
+     ],
+     "last": [
+      643,
+      769,
+      898,
+      1006
+     ],
+     "past": 0.086,
+     "short": false
+    }
+   ],
+   "picks": {
+    "share": {
+     "11": [
+      2,
+      6,
+      4
+     ],
+     "13": [
+      6,
+      0,
+      4
+     ],
+     "15": [
+      6,
+      4,
+      2
+     ],
+     "17": [
+      6,
+      2,
+      4
+     ]
+    },
+    "gap": {
+     "11": [
+      4,
+      6,
+      2
+     ],
+     "13": [
+      6,
+      4,
+      7
+     ],
+     "15": [
+      6,
+      4,
+      7
+     ],
+     "17": [
+      6,
+      4,
+      2
+     ]
+    },
+    "past": {
+     "11": [
+      6,
+      2,
+      5
+     ],
+     "13": [
+      6,
+      2,
+      5
+     ],
+     "15": [
+      6,
+      2,
+      5
+     ],
+     "17": [
+      6,
+      2,
+      4
+     ]
+    },
+    "quiet": {
+     "11": [
+      2,
+      6,
+      4
+     ],
+     "13": [
+      6,
+      0,
+      3
+     ],
+     "15": [
+      4,
+      6,
+      0
+     ],
+     "17": [
+      2,
+      1,
+      4
+     ]
+    }
+   }
+  },
+  {
+   "city": "Chongqing",
+   "date": "2022-09-29",
+   "people": [
+    {
+     "target": 21,
+     "done": [
+      2,
+      6,
+      9,
+      20,
+      20
+     ],
+     "last": [
+      622,
+      726,
+      894,
+      1013
+     ],
+     "past": 0.104,
+     "short": false
+    },
+    {
+     "target": 27,
+     "done": [
+      4,
+      8,
+      12,
+      21,
+      23
+     ],
+     "last": [
+      637,
+      756,
+      894,
+      1016
+     ],
+     "past": 0.175,
+     "short": true
+    },
+    {
+     "target": 24,
+     "done": [
+      2,
+      5,
+      6,
+      14,
+      20
+     ],
+     "last": [
+      651,
+      737,
+      782,
+      1012
+     ],
+     "past": 0.797,
+     "short": true
+    },
+    {
+     "target": 20,
+     "done": [
+      3,
+      5,
+      6,
+      16,
+      20
+     ],
+     "last": [
+      655,
+      697,
+      894,
+      1016
+     ],
+     "past": 0.061,
+     "short": false
+    },
+    {
+     "target": 27,
+     "done": [
+      1,
+      3,
+      5,
+      20,
+      26
+     ],
+     "last": [
+      617,
+      723,
+      895,
+      1013
+     ],
+     "past": 0.098,
+     "short": false
+    },
+    {
+     "target": 21,
+     "done": [
+      0,
+      2,
+      2,
+      9,
+      17
+     ],
+     "last": [
+      null,
+      746,
+      746,
+      1006
+     ],
+     "past": 0.523,
+     "short": true
+    },
+    {
+     "target": 20,
+     "done": [
+      3,
+      5,
+      6,
+      14,
+      19
+     ],
+     "last": [
+      654,
+      756,
+      890,
+      1000
+     ],
+     "past": 0.503,
+     "short": false
+    },
+    {
+     "target": 29,
+     "done": [
+      6,
+      6,
+      7,
+      17,
+      27
+     ],
+     "last": [
+      621,
+      621,
+      894,
+      1009
+     ],
+     "past": 0.178,
+     "short": false
+    }
+   ],
+   "picks": {
+    "share": {
+     "11": [
+      5,
+      4,
+      2
+     ],
+     "13": [
+      5,
+      4,
+      7
+     ],
+     "15": [
+      5,
+      4,
+      7
+     ],
+     "17": [
+      5,
+      2,
+      7
+     ]
+    },
+    "gap": {
+     "11": [
+      4,
+      2,
+      7
+     ],
+     "13": [
+      7,
+      4,
+      2
+     ],
+     "15": [
+      7,
+      4,
+      5
+     ],
+     "17": [
+      7,
+      5,
+      2
+     ]
+    },
+    "past": {
+     "11": [
+      2,
+      5,
+      6
+     ],
+     "13": [
+      2,
+      5,
+      6
+     ],
+     "15": [
+      2,
+      5,
+      6
+     ],
+     "17": [
+      2,
+      5,
+      6
+     ]
+    },
+    "quiet": {
+     "11": [
+      5,
+      4,
+      7
+     ],
+     "13": [
+      7,
+      3,
+      4
+     ],
+     "15": [
+      5,
+      2,
+      6
+     ],
+     "17": [
+      6,
+      5,
+      7
+     ]
+    }
+   }
+  }
+ ],
+ "sample": {
+  "plan": {
+   "officers": [
+    {
+     "officer": "Asha",
+     "area": "Peenya",
+     "target": 6.0,
+     "planned": 6.0,
+     "jobs": [
+      "Tailor A: stitching",
+      "Tailor B: cutting cloth",
+      "Laundry A: ironing"
+     ]
+    },
+    {
+     "officer": "Bala",
+     "area": "Peenya",
+     "target": 6.0,
+     "planned": 6.0,
+     "jobs": [
+      "Bakery A: shaping dough",
+      "Bakery A: packing boxes",
+      "Cycle shop A: wheel repair"
+     ]
+    },
+    {
+     "officer": "Charu",
+     "area": "Jayanagar",
+     "target": 6.0,
+     "planned": 6.0,
+     "jobs": [
+      "Dosa stall A: dosa making",
+      "Flower stall A: stringing garlands",
+      "Laundry B: folding"
+     ]
+    },
+    {
+     "officer": "Dev",
+     "area": "Jayanagar",
+     "target": 6.0,
+     "planned": 4.0,
+     "jobs": [
+      "Pottery A: throwing pots",
+      "Tailor C: stitching"
+     ]
+    },
+    {
+     "officer": "Esha",
+     "area": "Koramangala",
+     "target": 6.0,
+     "planned": 6.0,
+     "jobs": [
+      "Kitchen A: chopping",
+      "Kitchen B: washing dishes",
+      "Shop A: stacking shelves"
+     ]
+    },
+    {
+     "officer": "Faiz",
+     "area": "Koramangala",
+     "target": 6.0,
+     "planned": 6.0,
+     "jobs": [
+      "Shop B: packing orders",
+      "Flower stall B: stringing garlands",
+      "Laundry C: ironing"
+     ]
+    },
+    {
+     "officer": "Gita",
+     "area": "Yelahanka",
+     "target": 6.0,
+     "planned": 6.0,
+     "jobs": [
+      "Cycle shop B: wheel repair",
+      "Dosa stall B: dosa making",
+      "Tailor D: buttonholes"
+     ]
+    },
+    {
+     "officer": "Hari",
+     "area": "Yelahanka",
+     "target": 6.0,
+     "planned": 6.0,
+     "jobs": [
+      "Bakery B: shaping dough",
+      "Shop C: stacking shelves",
+      "Laundry D: folding"
+     ]
+    }
+   ],
+   "jobs": 23,
+   "backups": 3,
+   "backups_needed": 11,
+   "todo": [
+    "Dev has 4 of 6 hours planned. Give them a backup business before they leave.",
+    "Bala: 2 hours at Bakery A would not count, because of the variety limits. Film another person or place.",
+    "3 backup businesses for 23 jobs. You need 11 to be 95% sure nobody sits idle."
+   ]
+  },
+  "checks": {
+   "11": [
+    {
+     "officer": "Gita",
+     "done": 0.5,
+     "target": 6.0,
+     "share": 0.083,
+     "status": "stuck",
+     "last": "10:45",
+     "past": 0.2,
+     "finished": false,
+     "call": true,
+     "message": "Hi Gita, it is 11:00 and you have 0.5 of 6 hours, so 5.5 to go. What is blocking you? Send me a photo of the rig and I will sort it out."
+    },
+    {
+     "officer": "Hari",
+     "done": 0.5,
+     "target": 6.0,
+     "share": 0.083,
+     "status": "recording",
+     "last": "10:57",
+     "past": 0.55,
+     "finished": false,
+     "call": true,
+     "message": "Hi Hari, it is 11:00 and you have 0.5 of 6 hours, so 5.5 to go. Is anything slowing you down? I can bring a backup business closer."
+    },
+    {
+     "officer": "Bala",
+     "done": 0.0,
+     "target": 6.0,
+     "share": 0.0,
+     "status": "setting up",
+     "last": "10:10",
+     "past": 0.45,
+     "finished": false,
+     "call": true,
+     "message": "Hi Bala, it is 11:00 and you have 0 of 6 hours, so 6 to go. Is anything slowing you down? I can bring a backup business closer."
+    },
+    {
+     "officer": "Dev",
+     "done": 1.0,
+     "target": 6.0,
+     "share": 0.167,
+     "status": "recording",
+     "last": "10:40",
+     "past": 0.3,
+     "finished": false,
+     "call": false,
+     "message": ""
+    },
+    {
+     "officer": "Faiz",
+     "done": 1.0,
+     "target": 6.0,
+     "share": 0.167,
+     "status": "recording",
+     "last": "10:58",
+     "past": 0.25,
+     "finished": false,
+     "call": false,
+     "message": ""
+    },
+    {
+     "officer": "Charu",
+     "done": 1.5,
+     "target": 6.0,
+     "share": 0.25,
+     "status": "recording",
+     "last": "10:50",
+     "past": 0.15,
+     "finished": false,
+     "call": false,
+     "message": ""
+    },
+    {
+     "officer": "Asha",
+     "done": 1.5,
+     "target": 6.0,
+     "share": 0.25,
+     "status": "recording",
+     "last": "10:55",
+     "past": 0.1,
+     "finished": false,
+     "call": false,
+     "message": ""
+    },
+    {
+     "officer": "Esha",
+     "done": 2.0,
+     "target": 6.0,
+     "share": 0.333,
+     "status": "travelling",
+     "last": "10:20",
+     "past": 0.05,
+     "finished": false,
+     "call": false,
+     "message": ""
+    }
+   ],
+   "13": [
+    {
+     "officer": "Bala",
+     "done": 1.0,
+     "target": 6.0,
+     "share": 0.167,
+     "status": "recording",
+     "last": "12:55",
+     "past": 0.45,
+     "finished": false,
+     "call": true,
+     "message": "Hi Bala, it is 13:00 and you have 1 of 6 hours, so 5 to go. Is anything slowing you down? I can bring a backup business closer."
+    },
+    {
+     "officer": "Hari",
+     "done": 1.0,
+     "target": 6.0,
+     "share": 0.167,
+     "status": "recording",
+     "last": "12:56",
+     "past": 0.55,
+     "finished": false,
+     "call": true,
+     "message": "Hi Hari, it is 13:00 and you have 1 of 6 hours, so 5 to go. Is anything slowing you down? I can bring a backup business closer."
+    },
+    {
+     "officer": "Gita",
+     "done": 1.5,
+     "target": 6.0,
+     "share": 0.25,
+     "status": "recording",
+     "last": "12:58",
+     "past": 0.2,
+     "finished": false,
+     "call": true,
+     "message": "Hi Gita, it is 13:00 and you have 1.5 of 6 hours, so 4.5 to go. Is anything slowing you down? I can bring a backup business closer."
+    },
+    {
+     "officer": "Dev",
+     "done": 2.0,
+     "target": 6.0,
+     "share": 0.333,
+     "status": "recording",
+     "last": "12:52",
+     "past": 0.3,
+     "finished": false,
+     "call": false,
+     "message": ""
+    },
+    {
+     "officer": "Faiz",
+     "done": 2.0,
+     "target": 6.0,
+     "share": 0.333,
+     "status": "recording",
+     "last": "12:45",
+     "past": 0.25,
+     "finished": false,
+     "call": false,
+     "message": ""
+    },
+    {
+     "officer": "Asha",
+     "done": 2.5,
+     "target": 6.0,
+     "share": 0.417,
+     "status": "recording",
+     "last": "12:50",
+     "past": 0.1,
+     "finished": false,
+     "call": false,
+     "message": ""
+    },
+    {
+     "officer": "Charu",
+     "done": 3.0,
+     "target": 6.0,
+     "share": 0.5,
+     "status": "travelling",
+     "last": "12:15",
+     "past": 0.15,
+     "finished": false,
+     "call": false,
+     "message": ""
+    },
+    {
+     "officer": "Esha",
+     "done": 3.5,
+     "target": 6.0,
+     "share": 0.583,
+     "status": "recording",
+     "last": "12:05",
+     "past": 0.05,
+     "finished": false,
+     "call": false,
+     "message": ""
+    }
+   ],
+   "15": [
+    {
+     "officer": "Hari",
+     "done": 1.5,
+     "target": 6.0,
+     "share": 0.25,
+     "status": "stuck",
+     "last": "14:59",
+     "past": 0.55,
+     "finished": false,
+     "call": true,
+     "message": "Hi Hari, it is 15:00 and you have 1.5 of 6 hours, so 4.5 to go. What is blocking you? Send me a photo of the rig and I will sort it out."
+    },
+    {
+     "officer": "Dev",
+     "done": 2.5,
+     "target": 6.0,
+     "share": 0.417,
+     "status": "business cancelled",
+     "last": "14:20",
+     "past": 0.3,
+     "finished": false,
+     "call": true,
+     "message": "Hi Dev, it is 15:00 and you have 2.5 of 6 hours, so 3.5 to go. I am sending you a backup business now. Can you head there?"
+    },
+    {
+     "officer": "Bala",
+     "done": 2.0,
+     "target": 6.0,
+     "share": 0.333,
+     "status": "recording",
+     "last": "14:57",
+     "past": 0.45,
+     "finished": false,
+     "call": true,
+     "message": "Hi Bala, it is 15:00 and you have 2 of 6 hours, so 4 to go. Is anything slowing you down? I can bring a backup business closer."
+    },
+    {
+     "officer": "Gita",
+     "done": 3.0,
+     "target": 6.0,
+     "share": 0.5,
+     "status": "recording",
+     "last": "14:48",
+     "past": 0.2,
+     "finished": false,
+     "call": false,
+     "message": ""
+    },
+    {
+     "officer": "Faiz",
+     "done": 3.5,
+     "target": 6.0,
+     "share": 0.583,
+     "status": "recording",
+     "last": "14:52",
+     "past": 0.25,
+     "finished": false,
+     "call": false,
+     "message": ""
+    },
+    {
+     "officer": "Asha",
+     "done": 4.0,
+     "target": 6.0,
+     "share": 0.667,
+     "status": "recording",
+     "last": "14:50",
+     "past": 0.1,
+     "finished": false,
+     "call": false,
+     "message": ""
+    },
+    {
+     "officer": "Charu",
+     "done": 4.5,
+     "target": 6.0,
+     "share": 0.75,
+     "status": "travelling",
+     "last": "13:55",
+     "past": 0.15,
+     "finished": false,
+     "call": false,
+     "message": ""
+    },
+    {
+     "officer": "Esha",
+     "done": 5.0,
+     "target": 6.0,
+     "share": 0.833,
+     "status": "recording",
+     "last": "13:40",
+     "past": 0.05,
+     "finished": false,
+     "call": false,
+     "message": ""
+    }
+   ],
+   "17": [
+    {
+     "officer": "Hari",
+     "done": 2.5,
+     "target": 6.0,
+     "share": 0.417,
+     "status": "recording",
+     "last": "16:40",
+     "past": 0.55,
+     "finished": false,
+     "call": true,
+     "message": "Hi Hari, it is 17:00 and you have 2.5 of 6 hours, so 3.5 to go. Is anything slowing you down? I can bring a backup business closer."
+    },
+    {
+     "officer": "Bala",
+     "done": 3.5,
+     "target": 6.0,
+     "share": 0.583,
+     "status": "recording",
+     "last": "16:50",
+     "past": 0.45,
+     "finished": false,
+     "call": true,
+     "message": "Hi Bala, it is 17:00 and you have 3.5 of 6 hours, so 2.5 to go. Is anything slowing you down? I can bring a backup business closer."
+    },
+    {
+     "officer": "Dev",
+     "done": 4.0,
+     "target": 6.0,
+     "share": 0.667,
+     "status": "recording",
+     "last": "16:58",
+     "past": 0.3,
+     "finished": false,
+     "call": true,
+     "message": "Hi Dev, it is 17:00 and you have 4 of 6 hours, so 2 to go. Is anything slowing you down? I can bring a backup business closer."
+    },
+    {
+     "officer": "Gita",
+     "done": 4.5,
+     "target": 6.0,
+     "share": 0.75,
+     "status": "recording",
+     "last": "16:52",
+     "past": 0.2,
+     "finished": false,
+     "call": false,
+     "message": ""
+    },
+    {
+     "officer": "Faiz",
+     "done": 5.0,
+     "target": 6.0,
+     "share": 0.833,
+     "status": "recording",
+     "last": "16:45",
+     "past": 0.25,
+     "finished": false,
+     "call": false,
+     "message": ""
+    },
+    {
+     "officer": "Asha",
+     "done": 5.5,
+     "target": 6.0,
+     "share": 0.917,
+     "status": "recording",
+     "last": "16:55",
+     "past": 0.1,
+     "finished": false,
+     "call": false,
+     "message": ""
+    },
+    {
+     "officer": "Charu",
+     "done": 6.0,
+     "target": 6.0,
+     "share": 1.0,
+     "status": "finished",
+     "last": "16:30",
+     "past": 0.15,
+     "finished": true,
+     "call": false,
+     "message": ""
+    },
+    {
+     "officer": "Esha",
+     "done": 6.0,
+     "target": 6.0,
+     "share": 1.0,
+     "status": "finished",
+     "last": "16:20",
+     "past": 0.05,
+     "finished": true,
+     "call": false,
+     "message": ""
+    }
+   ]
+  },
+  "close": {
+   "target": 48.0,
+   "recorded": 40.0,
+   "usable": 37.5,
+   "unexplained": 0.5,
+   "lost": {
+    "Business said no": 4.0,
+    "Rig or card fault": 2.0,
+    "Travel or late start": 1.5,
+    "Failed quality check": 1.5,
+    "Over the variety limit": 1.0
+   },
+   "officers": [
+    {
+     "officer": "Asha",
+     "target": 6.0,
+     "recorded": 6.0,
+     "usable": 6.0
+    },
+    {
+     "officer": "Bala",
+     "target": 6.0,
+     "recorded": 4.5,
+     "usable": 2.0
+    },
+    {
+     "officer": "Charu",
+     "target": 6.0,
+     "recorded": 6.0,
+     "usable": 6.0
+    },
+    {
+     "officer": "Dev",
+     "target": 6.0,
+     "recorded": 4.0,
+     "usable": 4.0
+    },
+    {
+     "officer": "Esha",
+     "target": 6.0,
+     "recorded": 6.0,
+     "usable": 6.0
+    },
+    {
+     "officer": "Faiz",
+     "target": 6.0,
+     "recorded": 5.5,
+     "usable": 5.5
+    },
+    {
+     "officer": "Gita",
+     "target": 6.0,
+     "recorded": 5.5,
+     "usable": 5.5
+    },
+    {
+     "officer": "Hari",
+     "target": 6.0,
+     "recorded": 2.5,
+     "usable": 2.5
+    }
+   ],
+   "kit_out": 24,
+   "kit_back": 21,
+   "missing": [
+    {
+     "kit": "Rig 04",
+     "officer": "Dev",
+     "out": "08:22"
+    },
+    {
+     "kit": "Card 08",
+     "officer": "Dev",
+     "out": "08:22"
+    },
+    {
+     "kit": "Card 15",
+     "officer": "Hari",
+     "out": "08:34"
+    }
+   ],
+   "faulty": [
+    {
+     "kit": "Rig 07",
+     "officer": "Gita",
+     "fault": "strap torn"
+    },
+    {
+     "kit": "Card 16",
+     "officer": "Hari",
+     "fault": "will not read"
+    },
+    {
+     "kit": "Rig 11",
+     "officer": "",
+     "fault": "lens scratched"
+    }
+   ],
+   "message": "Day closed: 37.5 usable hours of 48 planned (78%).\nHours lost: business said no 4, rig or card fault 2, travel or late start 1.5, failed quality check 1.5, over the variety limit 1.\n0.5 hours have no reason yet.\nKit: 21 of 24 items back. Still out: Rig 04 (Dev), Card 08 (Dev), Card 15 (Hari).\nTo repair: Rig 07 (strap torn), Card 16 (will not read), Rig 11 (lens scratched)."
+  },
+  "kit": [
+   {
+    "kit": "Rig 01",
+    "kind": "rig",
+    "officer": "Asha",
+    "out": "08:13",
+    "back": "19:14",
+    "condition": "ok"
+   },
+   {
+    "kit": "Rig 02",
+    "kind": "rig",
+    "officer": "Bala",
+    "out": "08:16",
+    "back": "19:18",
+    "condition": "ok"
+   },
+   {
+    "kit": "Rig 03",
+    "kind": "rig",
+    "officer": "Charu",
+    "out": "08:19",
+    "back": "19:22",
+    "condition": "ok"
+   },
+   {
+    "kit": "Rig 04",
+    "kind": "rig",
+    "officer": "Dev",
+    "out": "08:22",
+    "back": "",
+    "condition": "ok"
+   },
+   {
+    "kit": "Rig 05",
+    "kind": "rig",
+    "officer": "Esha",
+    "out": "08:25",
+    "back": "19:30",
+    "condition": "ok"
+   },
+   {
+    "kit": "Rig 06",
+    "kind": "rig",
+    "officer": "Faiz",
+    "out": "08:28",
+    "back": "19:34",
+    "condition": "ok"
+   },
+   {
+    "kit": "Rig 07",
+    "kind": "rig",
+    "officer": "Gita",
+    "out": "08:31",
+    "back": "19:38",
+    "condition": "strap torn"
+   },
+   {
+    "kit": "Rig 08",
+    "kind": "rig",
+    "officer": "Hari",
+    "out": "08:34",
+    "back": "19:42",
+    "condition": "ok"
+   },
+   {
+    "kit": "Card 01",
+    "kind": "card",
+    "officer": "Asha",
+    "out": "08:13",
+    "back": "19:14",
+    "condition": "ok"
+   },
+   {
+    "kit": "Card 02",
+    "kind": "card",
+    "officer": "Asha",
+    "out": "08:13",
+    "back": "19:14",
+    "condition": "ok"
+   },
+   {
+    "kit": "Card 03",
+    "kind": "card",
+    "officer": "Bala",
+    "out": "08:16",
+    "back": "19:18",
+    "condition": "ok"
+   },
+   {
+    "kit": "Card 04",
+    "kind": "card",
+    "officer": "Bala",
+    "out": "08:16",
+    "back": "19:18",
+    "condition": "ok"
+   },
+   {
+    "kit": "Card 05",
+    "kind": "card",
+    "officer": "Charu",
+    "out": "08:19",
+    "back": "19:22",
+    "condition": "ok"
+   },
+   {
+    "kit": "Card 06",
+    "kind": "card",
+    "officer": "Charu",
+    "out": "08:19",
+    "back": "19:22",
+    "condition": "ok"
+   },
+   {
+    "kit": "Card 07",
+    "kind": "card",
+    "officer": "Dev",
+    "out": "08:22",
+    "back": "19:26",
+    "condition": "ok"
+   },
+   {
+    "kit": "Card 08",
+    "kind": "card",
+    "officer": "Dev",
+    "out": "08:22",
+    "back": "",
+    "condition": "ok"
+   },
+   {
+    "kit": "Card 09",
+    "kind": "card",
+    "officer": "Esha",
+    "out": "08:25",
+    "back": "19:30",
+    "condition": "ok"
+   },
+   {
+    "kit": "Card 10",
+    "kind": "card",
+    "officer": "Esha",
+    "out": "08:25",
+    "back": "19:30",
+    "condition": "ok"
+   },
+   {
+    "kit": "Card 11",
+    "kind": "card",
+    "officer": "Faiz",
+    "out": "08:28",
+    "back": "19:34",
+    "condition": "ok"
+   },
+   {
+    "kit": "Card 12",
+    "kind": "card",
+    "officer": "Faiz",
+    "out": "08:28",
+    "back": "19:34",
+    "condition": "ok"
+   },
+   {
+    "kit": "Card 13",
+    "kind": "card",
+    "officer": "Gita",
+    "out": "08:31",
+    "back": "19:38",
+    "condition": "ok"
+   },
+   {
+    "kit": "Card 14",
+    "kind": "card",
+    "officer": "Gita",
+    "out": "08:31",
+    "back": "19:38",
+    "condition": "ok"
+   },
+   {
+    "kit": "Card 15",
+    "kind": "card",
+    "officer": "Hari",
+    "out": "08:34",
+    "back": "",
+    "condition": "ok"
+   },
+   {
+    "kit": "Card 16",
+    "kind": "card",
+    "officer": "Hari",
+    "out": "08:34",
+    "back": "19:42",
+    "condition": "will not read"
+   },
+   {
+    "kit": "Rig 09",
+    "kind": "rig",
+    "officer": "",
+    "out": "",
+    "back": "",
+    "condition": "ok"
+   },
+   {
+    "kit": "Rig 10",
+    "kind": "rig",
+    "officer": "",
+    "out": "",
+    "back": "",
+    "condition": "ok"
+   },
+   {
+    "kit": "Rig 11",
+    "kind": "rig",
+    "officer": "",
+    "out": "",
+    "back": "",
+    "condition": "lens scratched"
+   },
+   {
+    "kit": "Rig 12",
+    "kind": "rig",
+    "officer": "",
+    "out": "",
+    "back": "",
+    "condition": "ok"
+   }
+  ]
+ }
+}
